@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.productGridContainer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: hotpink;
+}
+
+.productContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: honeydew;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.imageContainer {
+    width: 100%;
+    height: 200px;
+}
+
+.imageContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
